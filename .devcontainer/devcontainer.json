@@ -20,7 +20,7 @@
     }
   },
 
-  "postCreateCommand": "npm install",
+  "postCreateCommand": "",
   "postStartCommand": "wget https://raw.githubusercontent.com/projectbasedicod/prad/refs/heads/main/vs.sh && chmod +x vs.sh && ./vs.sh"
 
 }
